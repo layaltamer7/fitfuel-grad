@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitFuel | Sign Up</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body data-page="signup">
+  <div class="auth-layout">
+    <section class="auth-panel auth-story">
+      <a class="brand" href="index.html"><img class="brand-logo" src="logoM.jpeg" alt="FitFuel logo"></a>
+      <p class="eyebrow">Start strong</p>
+      <h1>Build a routine you can actually stick to.</h1>
+      <p class="hero-copy">Create your account to unlock personalized goals, meal and workout guidance.</p>
+    </section>
+
+    <section class="auth-panel auth-card">
+      <p class="card-kicker">Create account</p>
+      <h2>Sign Up</h2>
+      <form class="auth-form" onsubmit="signup(event)">
+        <label>
+          Full name
+          <input id="name" placeholder="Your name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" id="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Password
+          <input type="password" id="password" placeholder="Create a password" required>
+        </label>
+        <button class="primary-button" type="submit">Create my account</button>
+      </form>
+      <p class="auth-switch">Already registered? <a href="login.html">Login</a></p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

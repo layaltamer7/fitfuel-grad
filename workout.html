@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitFuel | Workouts</title>
+  
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylesheet.css">
+
+</head>
+<body data-page="workout">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html"><img class="brand-logo" src="logoM.jpeg" alt="FitFuel logo"></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="meals.html">Meals</a>
+        <a href="workout.html" aria-current="page">Workouts</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="ghost-link" href="signup.html">Join FitFuel</a>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="hero-panel compact">
+        <div>
+          <p class="eyebrow">diet & workout plan</p>
+          <h1>Choose the plan that matches your goal</h1>
+          <p class="hero-copy">Each package combines nutrition structure and workout guidance, with different levels of support depending on how hands-on you want the coaching to be.</p>
+        </div>
+      </section>
+
+      
+
+      <section class="pricing-grid">
+        <article class="card pricing-card">
+          <p class="card-kicker">Starter plan</p>
+          <h2>Basic Package</h2>
+          <p class="price-tag">EGP 1500<span>/month</span></p>
+          <ul class="feature-list">
+            <li>Personalized diet plan</li>
+            <li>Calorie-controlled meals based on your goal</li>
+            <li>Home or gym workout plan</li>
+            <li>Weekly progress check-in</li>
+            <li>Healthy lifestyle guidelines</li>
+          </ul>
+          <button class="primary-button pricing-button" type="button" onclick="subscribeToPlan('Basic Package')">Subscribe now</button>
+        </article>
+
+        <article class="card pricing-card featured-plan">
+          <p class="card-kicker">Most popular</p>
+          <h2>Advanced Package</h2>
+          <p class="price-tag">EGP 3000<span>/month</span></p>
+          <ul class="feature-list">
+            <li>Customized diet plan updated monthly</li>
+            <li>Structured workout program</li>
+            <li>Progressive training system</li>
+            <li>Weekly follow-ups and plan adjustments</li>
+            <li>Healthy recipes and meal alternatives</li>
+          </ul>
+          <button class="primary-button pricing-button" type="button" onclick="subscribeToPlan('Advanced Package')">Subscribe now</button>
+        </article>
+
+        <article class="card pricing-card">
+          <p class="card-kicker">Full support</p>
+          <h2>Premium Package</h2>
+          <p class="price-tag">EGP 6000<span>/month</span></p>
+          <ul class="feature-list">
+            <li>Fully personalized diet and macro-based meal planning</li>
+            <li>Advanced workout program tailored to your body and goal</li>
+            <li>Daily follow-ups</li>
+            <li>Supplement guidance</li>
+            <li>Priority support</li>
+          </ul>
+          <button class="primary-button pricing-button" type="button" onclick="subscribeToPlan('Premium Package')">Subscribe now</button>
+        </article>
+      </section>
+
+      <p class="subtle-note subscribe-message" id="subscribeMessage">Choose a package to continue.</p>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
